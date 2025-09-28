@@ -1,0 +1,13 @@
+==================================================
+           RELATÓRIO DIÁRIO
+==================================================
+SISTEMA DE ATENDIMENTO CLÍNICA UNIVERSITÁRIA
+==================================================
+
+📊 RESUMO DO DIA:
+Total de pacientes atendidos: 5
+Média de idade: 54,0 anos
+Paciente mais idoso: Rosa Almeida (80 anos)
+==================================================
+Data/Hora: 28/09/2025 18:40
+==================================================

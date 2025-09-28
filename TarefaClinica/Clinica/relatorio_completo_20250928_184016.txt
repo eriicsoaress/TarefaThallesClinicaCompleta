@@ -1,0 +1,35 @@
+============================================================
+        RELATÓRIO COMPLETO DE ATENDIMENTOS
+============================================================
+SISTEMA DE ATENDIMENTO CLÍNICA UNIVERSITÁRIA
+============================================================
+
+Data/Hora: 28/09/2025 18:40
+Total de atendimentos: 5
+
+--- RESUMO POR PRIORIDADE ---
+
+Normal:
+  • Ana Silva (25 anos) - Consulta de rotina
+
+Idoso (65+ anos):
+  • Pedro Costa (70 anos) - Pressão alta
+  • Rosa Almeida (80 anos) - Dor no peito
+
+Urgente:
+  • Carlos Mendes (50 anos) - Emergência cardíaca
+  • João Santos (45 anos) - Dor de cabeça
+
+--- ANÁLISE ESTATÍSTICA ---
+Idade média: 54,0 anos
+Pacientes idosos (65+): 2 (40,0%)
+Pacientes menores de 18 anos: 0 (0,0%)
+
+--- DISTRIBUIÇÃO POR PRIORIDADE ---
+Pacientes normais: 1 (20,0%)
+Pacientes idosos (65+): 2 (40,0%)
+Pacientes urgentes: 2 (40,0%)
+
+============================================================
+Relatório gerado automaticamente pelo Sistema de Atendimento
+============================================================
